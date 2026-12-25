@@ -1,0 +1,13 @@
+Oggetto – Accesso personale in sola lettura ai consumi elettrici
+
+Buongiorno,
+
+vorrei consultare i consumi della mia fornitura domestica Octopus Energy Italia in una dashboard privata. Un programma sul mio Mac leggerebbe una volta al giorno i prelievi elettrici effettivi dei giorni conclusi, senza modificare il contratto. La dashboard è accessibile solo sul mio Mac.
+
+Potete confermarmi se per la mia utenza è disponibile gratuitamente l’accesso GraphQL alle misure effettive a intervalli di 15 minuti? Se la granularità disponibile è diversa, quale dettaglio e quale ritardo di pubblicazione sono previsti?
+
+Vorrei sapere come generare una chiave API personale in sola lettura oppure richiedere un client OAuth pubblico con Device Authorization Grant, senza URI di reindirizzamento e con possibilità di rinnovo dell’accesso. Le sole risorse richieste sono l’identificazione della mia fornitura e le sue misure di consumo.
+
+Chiedo solo informazioni e istruzioni per l’accesso gratuito. Non autorizzo l’attivazione di servizi a pagamento.
+
+Grazie.

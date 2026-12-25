@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-title" content="Energia Casa">
+  <link rel="icon" href="/energia.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/energia-180.png">
+  <link rel="manifest" crossorigin="use-credentials" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#5531b3">
+  <title>Energia Casa</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand">
+        <img width="38" height="38" src="/energia.svg" alt="">
+        Energia Casa
+      </div>
+      <nav aria-label="Sezione">
+        <button data-view="recent" aria-pressed="false" hidden>Recenti</button>
+        <button data-view="kwh" aria-pressed="true">Consumi</button>
+        <button data-view="amount" aria-pressed="false">Spesa</button>
+        <button data-view="insights" aria-pressed="false">Analisi</button>
+        <button data-view="sim" aria-pressed="false">Simula</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="demo" class="badge" hidden>Demo · Dati di esempio</p>
+    <p id="error" role="alert" hidden>Riepilogo non disponibile. Controlla il file locale private/bollette.json e ricarica la pagina.</p>
+    <div id="dashboard" hidden>
+      <div class="heading"><h1 id="page-title">Panoramica</h1><span id="range"></span></div>
+      <div id="tools" hidden></div>
+      <section class="hero" aria-label="Riepilogo del periodo">
+        <img src="/valle.svg" alt="">
+        <div id="summary"></div>
+      </section>
+      <div id="recent" hidden>
+        <div id="projection"></div>
+        <div class="heading section-title"><h2>Profilo orario</h2><span id="curve-period"></span></div>
+        <div class="grid">
+          <section class="panel">
+            <div class="heading"><h2>Quando consumi di più</h2><span class="badge" id="sample"></span></div>
+            <div id="breakdown"></div>
+            <p id="estimate"></p>
+          </section>
+          <section class="panel">
+            <h2 id="comparison-title">Confronto</h2>
+            <div id="comparison"></div>
+          </section>
+        </div>
+      </div>
+      <div class="grid" id="history">
+        <section class="panel chart">
+          <div class="heading"><h2 id="title"></h2><span class="badge" id="coverage"></span></div>
+          <div id="plot" role="group" aria-labelledby="title"></div>
+          <div class="legend" id="legend"><span>Da bolletta</span><span>Dato assente</span></div>
+        </section>
+        <section class="panel detail" aria-live="polite">
+          <div class="heading">
+            <h2 id="month"></h2>
+            <div class="arrows">
+              <button id="prev" aria-label="Mese precedente">‹</button>
+              <button id="next" aria-label="Mese successivo">›</button>
+            </div>
+          </div>
+          <div id="readout"></div>
+        </section>
+      </div>
+      <section class="panel" id="analysis" hidden></section>
+      <div id="measurements" hidden>
+        <section class="panel curve">
+          <div class="heading">
+            <h2>Potenza ogni 15 minuti</h2>
+            <select id="date" aria-label="Giorno da visualizzare"></select>
+          </div>
+          <div class="heading daily"><span id="daily"></span><output id="slot"></output></div>
+          <div id="intervals"></div>
+          <input type="range" min="0" max="95" id="cursor" aria-label="Quarto d’ora">
+          <div class="heading scale"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+          <p id="quality"></p>
+        </section>
+        <section class="panel insights">
+          <h2>Confronti sui 12 mesi</h2>
+          <div id="insights"></div>
+        </section>
+      </div>
+      <div id="archive" hidden></div>
+      <details class="panel" id="equipment" hidden>
+        <summary>Impianti e quadro elettrico</summary>
+      </details>
+      <footer><span id="source"></span><span id="updated"></span></footer>
+    </div>
+  </main>
+</body>
+</html>

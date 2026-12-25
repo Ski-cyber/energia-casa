@@ -1,0 +1,13 @@
+{
+  "name": "Energia Casa",
+  "short_name": "Energia Casa",
+  "lang": "it",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#5531b3",
+  "background_color": "#f7f8fc",
+  "icons": [
+    { "src": "/energia-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/energia-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,17 @@
+# Dati locali e credenziali
+/private/
+/tmp/
+.env*
+*.csv
+*.xml
+*.xlsx
+*.xls
+*.pdf
+*.zip
+*.log
+*.jsonl
+*.pem
+*.key
+bollette.json
+node_modules/
+.DS_Store

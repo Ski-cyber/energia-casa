@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Energia Casa · Octopus Italia",
+  "version": "1.0.0",
+  "description": "Legge le fasce dalla pagina Consumi della sessione Octopus già aperta e aggiorna Energia Casa sul Mac.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvWC3RGCB7ifVZPEzT/9ZgECWAvngRXoj67c45SE395OafLZKkDOatvKm0ABjSUWmU0vJbGvV1EcflpZPuicK4pScfatwtzlPwqzrowdn/4pi4NJ2hoIqcXFKcJCsdvMdSSoUMMINMLWS1FrYcvwcK7Bzf2OpmB6246jvz2dpwNJhgtZ7Nyz8OX8b1kYvd0dcwLRq/mgDrz0CbdIzgS6uWd1cdJNXT478+Nlp11nQtjBM0sOWs3ZFgc8aTjcGv9hqybpxSEUqS4jEQm57lGIkRnFthz/kmWOVXzbUwmJrt9k4vnem/9ETda7/zTBpHDIxnYY4SJKbZWPGrnotj/u8dQIDAQAB",
+  "permissions": [
+    "scripting",
+    "alarms",
+    "storage",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "https://octopusenergy.it/*"
+  ],
+  "background": {
+    "service_worker": "worker.mjs",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Energia Casa"
+  },
+  "icons": {
+    "128": "energia.png"
+  }
+}

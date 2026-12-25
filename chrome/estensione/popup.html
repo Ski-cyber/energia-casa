@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<title>Energia Casa</title>
+<style>
+ body{width:290px;margin:18px;font:14px/1.5 system-ui;color:#24233c}
+ h1{font-size:19px;display:flex;align-items:center;gap:10px}
+ img{border-radius:8px} label,button,output{display:block;margin:12px 0}
+ input{accent-color:#6341ca} p,small{color:#5d5a77}button{background:#6341ca;color:white;border:0;border-radius:12px;width:100%;padding:12px;font:inherit;cursor:pointer}
+ output{padding:10px;background:#f3f0fc;border-radius:10px}
+</style>
+<h1><img src="energia.png" alt="" width="34">Energia Casa</h1>
+<p>Lascia aperta la sezione Consumi di Octopus Italia. Il controllo legge le fasce in una nuova scheda e le salva sul Mac.</p>
+<label><input id="daily" type="checkbox"> Controllo giornaliero dopo le 13</label>
+<button>Aggiorna ora</button>
+<output aria-live="polite">Nessun controllo eseguito.</output>
+<script src="popup.mjs" type="module"></script>
+</html>
